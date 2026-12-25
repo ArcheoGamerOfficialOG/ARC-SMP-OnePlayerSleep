@@ -1,0 +1,11 @@
+# OnePlayerSleep config
+
+# How many seconds the player must stay in bed before the night is skipped
+sleep-delay-seconds: 5
+
+# Also clear rain/thunder when the night is skipped
+clear-weather: true
+
+# Message sent to everyone in that world when the night is skipped.
+# %player% = the player who slept. Use & for colours. Leave empty ("") for no message.
+skip-message: "&e%player% slept through the night. Good morning!"

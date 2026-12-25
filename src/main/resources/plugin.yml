@@ -1,0 +1,18 @@
+name: OnePlayerSleep
+version: '${version}'
+main: dev.arcsmp.oneplayersleep.OnePlayerSleep
+api-version: '26.4'
+description: One player sleeping is enough to skip the night.
+authors: [ARC SMP]
+
+commands:
+  oneplayersleep:
+    description: Reload the OnePlayerSleep config.
+    usage: "/oneplayersleep reload"
+    aliases: [onesleep]
+    permission: oneplayersleep.reload
+
+permissions:
+  oneplayersleep.reload:
+    description: Reload the config.
+    default: op
